@@ -1,0 +1,4534 @@
+{
+ "store": {
+  "nodes": {
+   "finding:opp-cl-001": {
+    "id": "finding:opp-cl-001",
+    "type": "finding",
+    "label": "OPP cl-001: Freelancer Needed: YouTube Setup & AI Video Training",
+    "layer": "market",
+    "attrs": {
+     "board": "craigslist",
+     "sub": "craigslist",
+     "need": "YouTube channel setup, AI video tools setup, 3 AI videos, training session, social accounts; fixed-price, quote total",
+     "contact": "4a5cc36b1b263f268d5c3eea05c220b6@gigs.craigslist.org",
+     "url": "https://www.craigslist.org/view/d/maple-ridge-freelancer-needed-youtube/pycnz637vvLo5kRsEhMf4C",
+     "status": "sent",
+     "date": "2026-09-28",
+     "note": ""
+    }
+   },
+   "channel:craigslist": {
+    "id": "channel:craigslist",
+    "type": "channel",
+    "label": "craigslist",
+    "layer": "market",
+    "attrs": {
+     "board": "craigslist"
+    }
+   },
+   "person:poster-email-4a5cc36b1b263f268d5c3eea05c220b6-gigs-cr": {
+    "id": "person:poster-email-4a5cc36b1b263f268d5c3eea05c220b6-gigs-cr",
+    "type": "person",
+    "label": "4a5cc36b1b263f268d5c3eea05c220b6@gigs.craigslist.org (email)",
+    "layer": "human",
+    "attrs": {
+     "handle": "4a5cc36b1b263f268d5c3eea05c220b6@gigs.craigslist.org",
+     "method": "email"
+    }
+   },
+   "contact_point:cl-001-email": {
+    "id": "contact_point:cl-001-email",
+    "type": "contact_point",
+    "label": "cl-001 via email",
+    "layer": "market",
+    "attrs": {
+     "method": "email",
+     "detail": "4a5cc36b1b263f268d5c3eea05c220b6@gigs.craigslist.org"
+    }
+   },
+   "finding:opp-cl-002": {
+    "id": "finding:opp-cl-002",
+    "type": "finding",
+    "label": "OPP cl-002: Developer Wanted for GTA Creator Marketing Agency",
+    "layer": "market",
+    "attrs": {
+     "board": "craigslist",
+     "sub": "craigslist",
+     "need": "troubleshoot issues across accounts/platforms/apps/tools, help build AI models and AI-assisted content for creators; project-based",
+     "contact": "e1c514360f1c3ebda77ce5544156b8f4@gigs.craigslist.org",
+     "url": "https://www.craigslist.org/view/d/downtown-toronto-developer-wanted-for/5V99igH9LbkZhNpr2z6M4w",
+     "status": "sent",
+     "date": "2026-10-09",
+     "note": ""
+    }
+   },
+   "person:poster-email-e1c514360f1c3ebda77ce5544156b8f4-gigs-cr": {
+    "id": "person:poster-email-e1c514360f1c3ebda77ce5544156b8f4-gigs-cr",
+    "type": "person",
+    "label": "e1c514360f1c3ebda77ce5544156b8f4@gigs.craigslist.org (email)",
+    "layer": "human",
+    "attrs": {
+     "handle": "e1c514360f1c3ebda77ce5544156b8f4@gigs.craigslist.org",
+     "method": "email"
+    }
+   },
+   "contact_point:cl-002-email": {
+    "id": "contact_point:cl-002-email",
+    "type": "contact_point",
+    "label": "cl-002 via email",
+    "layer": "market",
+    "attrs": {
+     "method": "email",
+     "detail": "e1c514360f1c3ebda77ce5544156b8f4@gigs.craigslist.org"
+    }
+   },
+   "finding:opp-cl-003": {
+    "id": "finding:opp-cl-003",
+    "type": "finding",
+    "label": "OPP cl-003: I need help with outlook etc",
+    "layer": "market",
+    "attrs": {
+     "board": "craigslist",
+     "sub": "craigslist",
+     "need": "in-home computer help: restore Outlook, Thunderbird-to-Outlook transfer, fix slow computer; cash, at their home",
+     "contact": "",
+     "url": "https://www.craigslist.org/view/d/grimsby-need-help-with-outlook-etc/ghwNHwXonjTPzEta5xYZXu",
+     "status": "rejected",
+     "date": "2026-10-09",
+     "note": "in-person only in Grimsby ON; not remote-doable from BC"
+    }
+   },
+   "contact_point:cl-003-unknown": {
+    "id": "contact_point:cl-003-unknown",
+    "type": "contact_point",
+    "label": "cl-003 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": ""
+    }
+   },
+   "finding:opp-bc-001": {
+    "id": "finding:opp-bc-001",
+    "type": "finding",
+    "label": "OPP bc-001: Vancouver Players Wanted to Try Mobile and PC Games",
+    "layer": "market",
+    "attrs": {
+     "board": "craigslist",
+     "sub": "craigslist",
+     "need": "game testing from home, 5-15 min sessions, no fixed schedule; $30 compensation",
+     "contact": "4816b7810c163b5fb25705c09e2d46f7@gigs.craigslist.org",
+     "url": "https://www.craigslist.org/view/d/vancouver-vancouver-players-wanted-to/6WehFbCtP6XUKKuiq4SnjK",
+     "status": "sent",
+     "date": "2026-10-09",
+     "note": ""
+    }
+   },
+   "person:poster-email-4816b7810c163b5fb25705c09e2d46f7-gigs-cr": {
+    "id": "person:poster-email-4816b7810c163b5fb25705c09e2d46f7-gigs-cr",
+    "type": "person",
+    "label": "4816b7810c163b5fb25705c09e2d46f7@gigs.craigslist.org (email)",
+    "layer": "human",
+    "attrs": {
+     "handle": "4816b7810c163b5fb25705c09e2d46f7@gigs.craigslist.org",
+     "method": "email"
+    }
+   },
+   "contact_point:bc-001-email": {
+    "id": "contact_point:bc-001-email",
+    "type": "contact_point",
+    "label": "bc-001 via email",
+    "layer": "market",
+    "attrs": {
+     "method": "email",
+     "detail": "4816b7810c163b5fb25705c09e2d46f7@gigs.craigslist.org"
+    }
+   },
+   "finding:opp-bc-002": {
+    "id": "finding:opp-bc-002",
+    "type": "finding",
+    "label": "OPP bc-002: Freelancer Needed: YouTube Setup & AI Video Training",
+    "layer": "market",
+    "attrs": {
+     "board": "craigslist",
+     "sub": "craigslist",
+     "need": "duplicate of cl-001",
+     "contact": "",
+     "url": "https://www.craigslist.org/view/d/maple-ridge-freelancer-needed-youtube/pycnz637vvLo5kRsEhMf4C",
+     "status": "contacted",
+     "date": "2026-09-28",
+     "note": "SMS sent via Pixel 2026-10-10 ~09:44 PDT, Android confirmed sent"
+    }
+   },
+   "contact_point:bc-002-unknown": {
+    "id": "contact_point:bc-002-unknown",
+    "type": "contact_point",
+    "label": "bc-002 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": ""
+    }
+   },
+   "finding:opp-bc-003": {
+    "id": "finding:opp-bc-003",
+    "type": "finding",
+    "label": "OPP bc-003: Tech Tutors Needed (Salt Spring Literacy)",
+    "layer": "market",
+    "attrs": {
+     "board": "saltspringexchange",
+     "sub": "saltspringexchange",
+     "need": "volunteer tutoring on phones/computers/internet/AI",
+     "contact": "info@saltspringliteracy.org",
+     "url": "https://saltspringexchange.com/list/tech-tutors-needed/",
+     "status": "rejected",
+     "date": "2026-10-07",
+     "note": "unpaid volunteer gig, no money"
+    }
+   },
+   "channel:saltspringexchange": {
+    "id": "channel:saltspringexchange",
+    "type": "channel",
+    "label": "saltspringexchange",
+    "layer": "market",
+    "attrs": {
+     "board": "saltspringexchange"
+    }
+   },
+   "person:poster-email-info-saltspringliteracy-org": {
+    "id": "person:poster-email-info-saltspringliteracy-org",
+    "type": "person",
+    "label": "info@saltspringliteracy.org (email)",
+    "layer": "human",
+    "attrs": {
+     "handle": "info@saltspringliteracy.org",
+     "method": "email"
+    }
+   },
+   "contact_point:bc-003-email": {
+    "id": "contact_point:bc-003-email",
+    "type": "contact_point",
+    "label": "bc-003 via email",
+    "layer": "market",
+    "attrs": {
+     "method": "email",
+     "detail": "info@saltspringliteracy.org"
+    }
+   },
+   "finding:opp-bc-004": {
+    "id": "finding:opp-bc-004",
+    "type": "finding",
+    "label": "OPP bc-004: Help with website using squarespace",
+    "layer": "market",
+    "attrs": {
+     "board": "saltspringexchange",
+     "sub": "saltspringexchange",
+     "need": "tutoring help designing a website in Squarespace; likely multiple sessions",
+     "contact": "",
+     "url": "https://saltspringexchange.com/list/help-with-website-using-squarespace/",
+     "status": "awaiting_reply",
+     "date": "2026-10-01",
+     "note": "Kathleen asked prices 10:14 PDT. Agent quoted $30/hr 1:1 Squarespace tutoring, 2-3 sessions typical, screenshare or in-person; agent SMS send x3 FAILED (phone fine, send path rejecting), Zack sending manually. Awaiting reply."
+    }
+   },
+   "contact_point:bc-004-unknown": {
+    "id": "contact_point:bc-004-unknown",
+    "type": "contact_point",
+    "label": "bc-004 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": ""
+    }
+   },
+   "finding:opp-bc-005": {
+    "id": "finding:opp-bc-005",
+    "type": "finding",
+    "label": "OPP bc-005: Haskell Guru Senior Programer/System Analyst",
+    "layer": "market",
+    "attrs": {
+     "board": "used.ca",
+     "sub": "used.ca",
+     "need": "Haskell code alignment with non-provisional patent filing; niche contract coding",
+     "contact": "",
+     "url": "https://www.used.ca/bc/help-wanted/haskell-guru-senior-programersystem-analyst-/b31cae475bb34e0387275a98edda",
+     "status": "blocked",
+     "date": "2026-10-04",
+     "note": "Email Seller login-walled; no contact obtainable"
+    }
+   },
+   "channel:used-ca": {
+    "id": "channel:used-ca",
+    "type": "channel",
+    "label": "used.ca",
+    "layer": "market",
+    "attrs": {
+     "board": "used.ca"
+    }
+   },
+   "contact_point:bc-005-unknown": {
+    "id": "contact_point:bc-005-unknown",
+    "type": "contact_point",
+    "label": "bc-005 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": ""
+    }
+   },
+   "finding:opp-rd-001": {
+    "id": "finding:opp-rd-001",
+    "type": "finding",
+    "label": "OPP rd-001: [TASK] hiring full time editors",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/slavelabour",
+     "sub": "reddit r/slavelabour",
+     "need": "full-time UGC video ad editing, $300-400/month",
+     "contact": "reddit DM",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x2i42y/task_hiring_full_time_editors/",
+     "status": "manual",
+     "date": "2026-10-10",
+     "note": "Zack: take it, automate shamelessly. Apply via Reddit DM."
+    }
+   },
+   "channel:reddit-r-slavelabour": {
+    "id": "channel:reddit-r-slavelabour",
+    "type": "channel",
+    "label": "reddit r/slavelabour",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/slavelabour"
+    }
+   },
+   "contact_point:rd-001-unknown": {
+    "id": "contact_point:rd-001-unknown",
+    "type": "contact_point",
+    "label": "rd-001 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "reddit DM"
+    }
+   },
+   "finding:opp-rd-002": {
+    "id": "finding:opp-rd-002",
+    "type": "finding",
+    "label": "OPP rd-002: [TASK] 90% static WordPress site, 10-12 pages",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/slavelabour",
+     "sub": "reddit r/slavelabour",
+     "need": "build mostly-static WordPress site by end of Oct; pay ~$27 CAD",
+     "contact": "reddit DM",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x240y2/task_looking_for_someone_to_create_my_90_static/",
+     "status": "manual",
+     "date": "2026-10-10",
+     "note": "needs Zack's Reddit DM; thin pay but fast one-shot"
+    }
+   },
+   "contact_point:rd-002-unknown": {
+    "id": "contact_point:rd-002-unknown",
+    "type": "contact_point",
+    "label": "rd-002 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "reddit DM"
+    }
+   },
+   "finding:opp-rd-003": {
+    "id": "finding:opp-rd-003",
+    "type": "finding",
+    "label": "OPP rd-003: [Task] graphic designer $15, LinkedIn content",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/slavelabour",
+     "sub": "reddit r/slavelabour",
+     "need": "LinkedIn design, Pinterest aesthetic, human-made only (no AI), portfolio required",
+     "contact": "post comment",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x233fk/task_looking_for_a_creative_graphic_designer_15/",
+     "status": "manual",
+     "date": "2026-10-10",
+     "note": "Zack 10:00 doctrine: take everything computer-doable. Queued for Reddit DM."
+    }
+   },
+   "contact_point:rd-003-reddit": {
+    "id": "contact_point:rd-003-reddit",
+    "type": "contact_point",
+    "label": "rd-003 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "post comment"
+    }
+   },
+   "finding:opp-rd-004": {
+    "id": "finding:opp-rd-004",
+    "type": "finding",
+    "label": "OPP rd-004: [Task] QC person for video editing files",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/slavelabour",
+     "sub": "reddit r/slavelabour",
+     "need": "quality-check video files, $4-5/hr full-time",
+     "contact": "reddit DM",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x0i9of/task_looking_for_a_quality_control_person_for/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "Zack 10:00 doctrine: take everything computer-doable. Queued for Reddit DM."
+    }
+   },
+   "contact_point:rd-004-unknown": {
+    "id": "contact_point:rd-004-unknown",
+    "type": "contact_point",
+    "label": "rd-004 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "reddit DM"
+    }
+   },
+   "finding:opp-rd-005": {
+    "id": "finding:opp-rd-005",
+    "type": "finding",
+    "label": "OPP rd-005: [Task] Story writers for 50k sub channel",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/slavelabour",
+     "sub": "reddit r/slavelabour",
+     "need": "story writing $5-10/day, Discord contact",
+     "contact": "discord OG8286",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x0fee1/task_looking_for_story_writers_for_50k_sub_channel/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "Zack: take it. Contact is Discord user OG8286 \u2014 needs his Discord access."
+    }
+   },
+   "person:poster-discord-og8286": {
+    "id": "person:poster-discord-og8286",
+    "type": "person",
+    "label": "OG8286 (discord)",
+    "layer": "human",
+    "attrs": {
+     "handle": "OG8286",
+     "method": "discord"
+    }
+   },
+   "contact_point:rd-005-discord": {
+    "id": "contact_point:rd-005-discord",
+    "type": "contact_point",
+    "label": "rd-005 via discord",
+    "layer": "market",
+    "attrs": {
+     "method": "discord",
+     "detail": "discord OG8286"
+    }
+   },
+   "finding:opp-rd-006": {
+    "id": "finding:opp-rd-006",
+    "type": "finding",
+    "label": "OPP rd-006: [Hiring] Certified pentester, up to $1200",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/forhire",
+     "sub": "reddit r/forhire",
+     "need": "web app pentest + report; requires OSCP or equivalent certs",
+     "contact": "reddit DM",
+     "url": "https://www.reddit.com/r/forhire/comments/1x1gmzx/hiring_certified_cybersecurity_freelancer/",
+     "status": "rejected",
+     "date": "2026-10-10",
+     "note": "requires real certs (OSCP) we don't hold; can't honestly claim"
+    }
+   },
+   "channel:reddit-r-forhire": {
+    "id": "channel:reddit-r-forhire",
+    "type": "channel",
+    "label": "reddit r/forhire",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/forhire"
+    }
+   },
+   "contact_point:rd-006-unknown": {
+    "id": "contact_point:rd-006-unknown",
+    "type": "contact_point",
+    "label": "rd-006 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "reddit DM"
+    }
+   },
+   "finding:opp-rd-007": {
+    "id": "finding:opp-rd-007",
+    "type": "finding",
+    "label": "OPP rd-007: [HIRING] WooCommerce/Stripe subscription migration reviewer",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/forhire",
+     "sub": "reddit r/forhire",
+     "need": "review subscription migration, $40-60/hr or $60-100 flat, 1-2 hrs",
+     "contact": "reddit reply/DM",
+     "url": "https://www.reddit.com/r/forhire/comments/1x17axp/hiring_woocommercestripe_subscription_migration/",
+     "status": "manual",
+     "date": "2026-10-10",
+     "note": "needs Zack's Reddit; real tech work, good rate"
+    }
+   },
+   "contact_point:rd-007-unknown": {
+    "id": "contact_point:rd-007-unknown",
+    "type": "contact_point",
+    "label": "rd-007 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "reddit reply/DM"
+    }
+   },
+   "finding:opp-rd-008": {
+    "id": "finding:opp-rd-008",
+    "type": "finding",
+    "label": "OPP rd-008: [Hiring] IT Support VA, $400/mo starting, Canada OK",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/forhire",
+     "sub": "reddit r/forhire",
+     "need": "basic IT support for US small biz, 3hrs/week, up to $2000/mo",
+     "contact": "reddit DM",
+     "url": "https://www.reddit.com/r/forhire/comments/1x0tizk/hiring_it_support_virtual_assistant_remote/",
+     "status": "manual",
+     "date": "2026-10-09",
+     "note": "needs Zack's Reddit; recurring monthly, Canada eligible"
+    }
+   },
+   "contact_point:rd-008-unknown": {
+    "id": "contact_point:rd-008-unknown",
+    "type": "contact_point",
+    "label": "rd-008 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "reddit DM"
+    }
+   },
+   "finding:opp-rd-009": {
+    "id": "finding:opp-rd-009",
+    "type": "finding",
+    "label": "OPP rd-009: [Hiring] Social media manager iOS travel apps $15-35/hr",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/forhire",
+     "sub": "reddit r/forhire",
+     "need": "social + short-form content; iOS user required; Google Form",
+     "contact": "google form",
+     "url": "https://www.reddit.com/r/forhire/comments/1x0bnle/hiring_freelance_social_media_manager_for_ios/",
+     "status": "rejected",
+     "date": "2026-10-07",
+     "note": "requires iOS user; he's on Pixel"
+    }
+   },
+   "person:poster-form-google-form": {
+    "id": "person:poster-form-google-form",
+    "type": "person",
+    "label": "google-form (form)",
+    "layer": "human",
+    "attrs": {
+     "handle": "google-form",
+     "method": "form"
+    }
+   },
+   "contact_point:rd-009-form": {
+    "id": "contact_point:rd-009-form",
+    "type": "contact_point",
+    "label": "rd-009 via form",
+    "layer": "market",
+    "attrs": {
+     "method": "form",
+     "detail": "google form"
+    }
+   },
+   "finding:opp-rd-010": {
+    "id": "finding:opp-rd-010",
+    "type": "finding",
+    "label": "OPP rd-010: [Hiring] YouTube thumbnails $15-30 each, retainer",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit r/forhire",
+     "sub": "reddit r/forhire",
+     "need": "thumbnail design for finance channels, portfolio, Google Form",
+     "contact": "google form",
+     "url": "https://www.reddit.com/r/forhire/comments/1x02zyk/hiring_youtube_thumbnail_designers_for_b2b/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "Google Form application; needs portfolio which we lack \u2014 weak but appliable"
+    }
+   },
+   "contact_point:rd-010-form": {
+    "id": "contact_point:rd-010-form",
+    "type": "contact_point",
+    "label": "rd-010 via form",
+    "layer": "market",
+    "attrs": {
+     "method": "form",
+     "detail": "google form"
+    }
+   },
+   "finding:opp-kj-001": {
+    "id": "finding:opp-kj-001",
+    "type": "finding",
+    "label": "OPP kj-001: Wanted: ANDROID & COMPUTER VOLUNTEER HELP",
+    "layer": "market",
+    "attrs": {
+     "board": "kijiji",
+     "sub": "kijiji",
+     "need": "unpaid volunteer to fix Android/computer/internet issues",
+     "contact": "kijiji message",
+     "url": "https://www.kijiji.ca/v-volunteers/mississauga-peel-region/android-computer-volunteer-help-clear-up-issues-person-n-diff/1744204056",
+     "status": "rejected",
+     "date": "2026-10-03",
+     "note": "unpaid volunteer"
+    }
+   },
+   "channel:kijiji": {
+    "id": "channel:kijiji",
+    "type": "channel",
+    "label": "kijiji",
+    "layer": "market",
+    "attrs": {
+     "board": "kijiji"
+    }
+   },
+   "person:poster-kijiji-in-app-message": {
+    "id": "person:poster-kijiji-in-app-message",
+    "type": "person",
+    "label": "in-app-message (kijiji)",
+    "layer": "human",
+    "attrs": {
+     "handle": "in-app-message",
+     "method": "kijiji"
+    }
+   },
+   "contact_point:kj-001-kijiji": {
+    "id": "contact_point:kj-001-kijiji",
+    "type": "contact_point",
+    "label": "kj-001 via kijiji",
+    "layer": "market",
+    "attrs": {
+     "method": "kijiji",
+     "detail": "kijiji message"
+    }
+   },
+   "finding:opp-kj-002": {
+    "id": "finding:opp-kj-002",
+    "type": "finding",
+    "label": "OPP kj-002: QUICKBOOKS ONLINE TUTOR WANTED",
+    "layer": "market",
+    "attrs": {
+     "board": "kijiji",
+     "sub": "kijiji",
+     "need": "tutor/assist with QuickBooks Online (poster on QB Desktop); temporary",
+     "contact": "kijiji message; phone behind reveal button",
+     "url": "https://www.kijiji.ca/v-accounting-management-jobs/markham-york-region/quickbooks-online-tutor-wanted/1744098963",
+     "status": "contacted",
+     "date": "2026-10-03",
+     "note": "SMS sent via Pixel 2026-10-10 09:43 PDT, confirmed in outbound box"
+    }
+   },
+   "contact_point:kj-002-kijiji": {
+    "id": "contact_point:kj-002-kijiji",
+    "type": "contact_point",
+    "label": "kj-002 via kijiji",
+    "layer": "market",
+    "attrs": {
+     "method": "kijiji",
+     "detail": "kijiji message; phone behind reveal button"
+    }
+   },
+   "finding:opp-kj-003": {
+    "id": "finding:opp-kj-003",
+    "type": "finding",
+    "label": "OPP kj-003: Office Organization (2 - 5 days)",
+    "layer": "market",
+    "attrs": {
+     "board": "kijiji",
+     "sub": "kijiji",
+     "need": "in-person office admin 2-5 days",
+     "contact": "kijiji message",
+     "url": "https://www.kijiji.ca/v-office-manager-receptionist-jobs/mississauga-peel-region/office-organization-2-5-days/1744471460",
+     "status": "rejected",
+     "date": "2026-10-07",
+     "note": "in-person Ontario"
+    }
+   },
+   "contact_point:kj-003-kijiji": {
+    "id": "contact_point:kj-003-kijiji",
+    "type": "contact_point",
+    "label": "kj-003 via kijiji",
+    "layer": "market",
+    "attrs": {
+     "method": "kijiji",
+     "detail": "kijiji message"
+    }
+   },
+   "finding:opp-kj-004": {
+    "id": "finding:opp-kj-004",
+    "type": "finding",
+    "label": "OPP kj-004: NEED AN AGENT FOR SELLING ON SOCIAL MEDIA MARKETPLACESS",
+    "layer": "market",
+    "attrs": {
+     "board": "kijiji",
+     "sub": "kijiji",
+     "need": "sell poster's computer/household products on social marketplaces; contract, remote",
+     "contact": "kijiji message",
+     "url": "https://www.kijiji.ca/v-sales-retail-jobs/city-of-toronto/need-an-agent-for-selling-on-social-media-marketplacess/1743830774",
+     "status": "manual",
+     "date": "2026-09-26",
+     "note": "remote consignment selling; needs Kijiji login to message"
+    }
+   },
+   "contact_point:kj-004-kijiji": {
+    "id": "contact_point:kj-004-kijiji",
+    "type": "contact_point",
+    "label": "kj-004 via kijiji",
+    "layer": "market",
+    "attrs": {
+     "method": "kijiji",
+     "detail": "kijiji message"
+    }
+   },
+   "finding:opp-kj-005": {
+    "id": "finding:opp-kj-005",
+    "type": "finding",
+    "label": "OPP kj-005: Wanted: Laptop trouble and help needed",
+    "layer": "market",
+    "attrs": {
+     "board": "kijiji",
+     "sub": "kijiji",
+     "need": "in-person laptop error screen + fan issue",
+     "contact": "kijiji message",
+     "url": "https://www.kijiji.ca/v-laptops/city-of-halifax/laptop-trouble-and-help-needed/1744488089",
+     "status": "rejected",
+     "date": "2026-10-07",
+     "note": "in-person Halifax"
+    }
+   },
+   "contact_point:kj-005-kijiji": {
+    "id": "contact_point:kj-005-kijiji",
+    "type": "contact_point",
+    "label": "kj-005 via kijiji",
+    "layer": "market",
+    "attrs": {
+     "method": "kijiji",
+     "detail": "kijiji message"
+    }
+   },
+   "finding:opp-clj-001": {
+    "id": "finding:opp-clj-001",
+    "type": "finding",
+    "label": "OPP clj-001: AI Content Creator (Vancouver)",
+    "layer": "market",
+    "attrs": {
+     "board": "craigslist jobs",
+     "sub": "craigslist jobs",
+     "need": "part-time AI content creator for Kove RX, 100% remote, 20-25 hrs/week, $2500/month, entry level, weekly content goal with AI tools",
+     "contact": "1ff40c9d11b23002afd80e8c5e60a3be@job.craigslist.org",
+     "url": "https://www.craigslist.org/view/d/vancouver-ai-content-creator/rxkoJozQxxmRUGo2wBY7hx",
+     "status": "sent",
+     "date": "2026-09-28",
+     "note": ""
+    }
+   },
+   "channel:craigslist-jobs": {
+    "id": "channel:craigslist-jobs",
+    "type": "channel",
+    "label": "craigslist jobs",
+    "layer": "market",
+    "attrs": {
+     "board": "craigslist jobs"
+    }
+   },
+   "person:poster-email-1ff40c9d11b23002afd80e8c5e60a3be-job-cra": {
+    "id": "person:poster-email-1ff40c9d11b23002afd80e8c5e60a3be-job-cra",
+    "type": "person",
+    "label": "1ff40c9d11b23002afd80e8c5e60a3be@job.craigslist.org (email)",
+    "layer": "human",
+    "attrs": {
+     "handle": "1ff40c9d11b23002afd80e8c5e60a3be@job.craigslist.org",
+     "method": "email"
+    }
+   },
+   "contact_point:clj-001-email": {
+    "id": "contact_point:clj-001-email",
+    "type": "contact_point",
+    "label": "clj-001 via email",
+    "layer": "market",
+    "attrs": {
+     "method": "email",
+     "detail": "1ff40c9d11b23002afd80e8c5e60a3be@job.craigslist.org"
+    }
+   },
+   "finding:opp-rd-011": {
+    "id": "finding:opp-rd-011",
+    "type": "finding",
+    "label": "OPP rd-011: [Hiring] GTM for early-stage B2B marketplace, paid 1-month contract",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "go-to-market for waste-based exports B2B marketplace: identify buyer segments, test pitch, run outreach; 1-month paid contract, possible full-time",
+     "contact": "Reddit DM u/Working-Number-783",
+     "url": "https://www.reddit.com/r/forhire/comments/1x2ih10/hiring_gtm_for_an_earlystage_b2b_marketplace_paid/",
+     "status": "manual",
+     "date": "2026-10-10",
+     "note": "Zack: GET IT. DM drafted and ready \u2014 fires the second Reddit login lands. Also hunting for alternate contact."
+    }
+   },
+   "channel:r-forhire": {
+    "id": "channel:r-forhire",
+    "type": "channel",
+    "label": "r/forhire",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit"
+    }
+   },
+   "person:poster-reddit-working-number-783": {
+    "id": "person:poster-reddit-working-number-783",
+    "type": "person",
+    "label": "Working-Number-783 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Working-Number-783",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-011-reddit": {
+    "id": "contact_point:rd-011-reddit",
+    "type": "contact_point",
+    "label": "rd-011 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/Working-Number-783"
+    }
+   },
+   "finding:opp-rd-012": {
+    "id": "finding:opp-rd-012",
+    "type": "finding",
+    "label": "OPP rd-012: [Hiring] YouTube Scriptwriter for Maritime History Channel",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/HireAWriter",
+     "need": "youtube scripts for maritime history channel, $400/script + performance bonus",
+     "contact": "Google Form https://forms.gle/UWTuiiWDhky2Y6zdA",
+     "url": "https://www.reddit.com/r/HireaWriter/comments/1x2e0z1/hiring_youtube_scriptwriter_for_maritime_history/",
+     "status": "manual",
+     "date": "2026-10-10",
+     "note": "form application, no login needed \u2014 filling now"
+    }
+   },
+   "channel:r-hireawriter": {
+    "id": "channel:r-hireawriter",
+    "type": "channel",
+    "label": "r/HireAWriter",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit"
+    }
+   },
+   "contact_point:rd-012-form": {
+    "id": "contact_point:rd-012-form",
+    "type": "contact_point",
+    "label": "rd-012 via form",
+    "layer": "market",
+    "attrs": {
+     "method": "form",
+     "detail": "Google Form https://forms.gle/UWTuiiWDhky2Y6zdA"
+    }
+   },
+   "finding:opp-rd-013": {
+    "id": "finding:opp-rd-013",
+    "type": "finding",
+    "label": "OPP rd-013: [Hiring] Reddit writer for treatment access questions",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/HireAWriter",
+     "need": "write reddit answers re treatment access, rate yours to name",
+     "contact": "Reddit DM u/claro-93",
+     "url": "https://www.reddit.com/r/HireaWriter/comments/1x0g9a1/hiring_reddit_writer_for_treatment_access/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-claro-93": {
+    "id": "person:poster-reddit-claro-93",
+    "type": "person",
+    "label": "claro-93 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "claro-93",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-013-reddit": {
+    "id": "contact_point:rd-013-reddit",
+    "type": "contact_point",
+    "label": "rd-013 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/claro-93"
+    }
+   },
+   "finding:opp-rd-014": {
+    "id": "finding:opp-rd-014",
+    "type": "finding",
+    "label": "OPP rd-014: [HIRING] Editing Manager for Meta Ads Agency (Remote)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/HireAWriter",
+     "need": "editing manager remote, $1500-2500/month",
+     "contact": "Reddit DM u/Born-Thought-4472",
+     "url": "https://www.reddit.com/r/HireaWriter/comments/1wyh9ak/hiring_editing_manager_for_meta_ads_agency_remote/",
+     "status": "manual",
+     "date": "2026-10-05",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-born-thought-4472": {
+    "id": "person:poster-reddit-born-thought-4472",
+    "type": "person",
+    "label": "Born-Thought-4472 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Born-Thought-4472",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-014-reddit": {
+    "id": "contact_point:rd-014-reddit",
+    "type": "contact_point",
+    "label": "rd-014 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/Born-Thought-4472"
+    }
+   },
+   "finding:opp-rd-015": {
+    "id": "finding:opp-rd-015",
+    "type": "finding",
+    "label": "OPP rd-015: Logo for indie dark fantasy game studio (\u20ac900-1500)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "logo design for indie game studio",
+     "contact": "hello@lostwoodgames.com",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x0u5uz/hiring_logo_for_an_indie_dark_fantasy_game_studio/",
+     "status": "sent",
+     "date": "2026-10-07",
+     "note": "EMAIL NOW: design pitch"
+    }
+   },
+   "channel:r-designjobs": {
+    "id": "channel:r-designjobs",
+    "type": "channel",
+    "label": "r/DesignJobs",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit"
+    }
+   },
+   "person:poster-email-hello-lostwoodgames-com": {
+    "id": "person:poster-email-hello-lostwoodgames-com",
+    "type": "person",
+    "label": "hello@lostwoodgames.com (email)",
+    "layer": "human",
+    "attrs": {
+     "handle": "hello@lostwoodgames.com",
+     "method": "email"
+    }
+   },
+   "contact_point:rd-015-email": {
+    "id": "contact_point:rd-015-email",
+    "type": "contact_point",
+    "label": "rd-015 via email",
+    "layer": "market",
+    "attrs": {
+     "method": "email",
+     "detail": "hello@lostwoodgames.com"
+    }
+   },
+   "finding:opp-rd-016": {
+    "id": "finding:opp-rd-016",
+    "type": "finding",
+    "label": "OPP rd-016: UI/UX Designer freelance projects ($250-600/project)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "freelance UI/UX design projects",
+     "contact": "sortexdev@outlook.com",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x0ms2e/hiring_looking_for_a_uiux_designer_for_freelance/",
+     "status": "sent",
+     "date": "2026-10-07",
+     "note": "EMAIL NOW: design pitch"
+    }
+   },
+   "person:poster-email-sortexdev-outlook-com": {
+    "id": "person:poster-email-sortexdev-outlook-com",
+    "type": "person",
+    "label": "sortexdev@outlook.com (email)",
+    "layer": "human",
+    "attrs": {
+     "handle": "sortexdev@outlook.com",
+     "method": "email"
+    }
+   },
+   "contact_point:rd-016-email": {
+    "id": "contact_point:rd-016-email",
+    "type": "contact_point",
+    "label": "rd-016 via email",
+    "layer": "market",
+    "attrs": {
+     "method": "email",
+     "detail": "sortexdev@outlook.com"
+    }
+   },
+   "finding:opp-rd-017": {
+    "id": "finding:opp-rd-017",
+    "type": "finding",
+    "label": "OPP rd-017: Freelance Designer Beauty/Social/Web ($60-120/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "freelance designer, beauty/social/web, remote",
+     "contact": "form https://forms.gle/z7EnsXy7as3Skvq27",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wzc5p6/hiring_freelance_designer_beauty_social_web_remote/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "form application \u2014 filling now"
+    }
+   },
+   "contact_point:rd-017-form": {
+    "id": "contact_point:rd-017-form",
+    "type": "contact_point",
+    "label": "rd-017 via form",
+    "layer": "market",
+    "attrs": {
+     "method": "form",
+     "detail": "form https://forms.gle/z7EnsXy7as3Skvq27"
+    }
+   },
+   "finding:opp-rd-018": {
+    "id": "finding:opp-rd-018",
+    "type": "finding",
+    "label": "OPP rd-018: Wedding Video Editor ongoing ($50/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/VideoEditing",
+     "need": "ongoing wedding video editing",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/VideoEditing/comments/1x020a7/iso_wedding_video_editor_ongoing_work_2627_50hr/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "channel:r-videoediting": {
+    "id": "channel:r-videoediting",
+    "type": "channel",
+    "label": "r/VideoEditing",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit"
+    }
+   },
+   "contact_point:rd-018-unknown": {
+    "id": "contact_point:rd-018-unknown",
+    "type": "contact_point",
+    "label": "rd-018 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-019": {
+    "id": "finding:opp-rd-019",
+    "type": "finding",
+    "label": "OPP rd-019: Premiere Pro podcast editor ($10-15/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/VideoEditing",
+     "need": "podcast video editing",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/VideoEditing/comments/1wz1cey/hiring_premiere_pro_video_editor_for_podcasts_10/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-019-unknown": {
+    "id": "contact_point:rd-019-unknown",
+    "type": "contact_point",
+    "label": "rd-019 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-020": {
+    "id": "finding:opp-rd-020",
+    "type": "finding",
+    "label": "OPP rd-020: OnlyFans video editor ($15/hr of footage)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/VideoEditing",
+     "need": "video editing",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/VideoEditing/comments/1wxsfzt/hiring_a_onlyfans_video_editor_15hr_of_footage/",
+     "status": "manual",
+     "date": "2026-10-04",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-020-unknown": {
+    "id": "contact_point:rd-020-unknown",
+    "type": "contact_point",
+    "label": "rd-020 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-021": {
+    "id": "finding:opp-rd-021",
+    "type": "finding",
+    "label": "OPP rd-021: CapCut editor ($15/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/VideoEditing",
+     "need": "capcut short-form editing",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/VideoEditing/comments/1wx9g08/hiring_a_capcut_editor_15hr/",
+     "status": "manual",
+     "date": "2026-10-04",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-021-unknown": {
+    "id": "contact_point:rd-021-unknown",
+    "type": "contact_point",
+    "label": "rd-021 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-022": {
+    "id": "finding:opp-rd-022",
+    "type": "finding",
+    "label": "OPP rd-022: Band logo (rate n/s)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "band logo design",
+     "contact": "comment/Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x27w34/hiring_band_logo/",
+     "status": "manual",
+     "date": "2026-10-10",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-022-reddit": {
+    "id": "contact_point:rd-022-reddit",
+    "type": "contact_point",
+    "label": "rd-022 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/Reddit DM"
+    }
+   },
+   "finding:opp-rd-023": {
+    "id": "finding:opp-rd-023",
+    "type": "finding",
+    "label": "OPP rd-023: Logo & wrap for food trailer (~$2000)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "logo + trailer wrap design",
+     "contact": "comment",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x1z5kp/hiring_logo_wrap_for_food_trailer_2000_budget/",
+     "status": "manual",
+     "date": "2026-10-09",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-023-reddit": {
+    "id": "contact_point:rd-023-reddit",
+    "type": "contact_point",
+    "label": "rd-023 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment"
+    }
+   },
+   "finding:opp-rd-024": {
+    "id": "finding:opp-rd-024",
+    "type": "finding",
+    "label": "OPP rd-024: UI/UX mobile app design review ($50-70)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "mobile app UI/UX review + improvements",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x1mxxq/hiring_uiux_designer_for_mobile_app_design_review/",
+     "status": "manual",
+     "date": "2026-10-09",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-024-unknown": {
+    "id": "contact_point:rd-024-unknown",
+    "type": "contact_point",
+    "label": "rd-024 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-025": {
+    "id": "finding:opp-rd-025",
+    "type": "finding",
+    "label": "OPP rd-025: Graphic designer carousels ($20/carousel)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "social media carousel design",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x1f9zq/for_hire_looking_for_a_graphic_designer_for_quick/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-025-unknown": {
+    "id": "contact_point:rd-025-unknown",
+    "type": "contact_point",
+    "label": "rd-025 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-026": {
+    "id": "finding:opp-rd-026",
+    "type": "finding",
+    "label": "OPP rd-026: Web designer (20\u20ac/h or fixed)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "web design",
+     "contact": "comment/Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x11ua4/hiring_looking_for_web_designer/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-026-reddit": {
+    "id": "contact_point:rd-026-reddit",
+    "type": "contact_point",
+    "label": "rd-026 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/Reddit DM"
+    }
+   },
+   "finding:opp-rd-027": {
+    "id": "finding:opp-rd-027",
+    "type": "finding",
+    "label": "OPP rd-027: Logo editing (rate n/s)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "logo editing",
+     "contact": "Reddit DM/comment",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x116gr/hiring_logo_editing/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-027-reddit": {
+    "id": "contact_point:rd-027-reddit",
+    "type": "contact_point",
+    "label": "rd-027 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM/comment"
+    }
+   },
+   "finding:opp-rd-028": {
+    "id": "finding:opp-rd-028",
+    "type": "finding",
+    "label": "OPP rd-028: OSRS artist for YouTube branding (~$20/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "youtube branding package design",
+     "contact": "comment",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1x0vkj1/hiring_osrs_artistdesigner_for_youtube_branding/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-028-reddit": {
+    "id": "contact_point:rd-028-reddit",
+    "type": "contact_point",
+    "label": "rd-028 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment"
+    }
+   },
+   "finding:opp-rd-029": {
+    "id": "finding:opp-rd-029",
+    "type": "finding",
+    "label": "OPP rd-029: Character concept artist & revision",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "character concept art",
+     "contact": "comment/Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wzr4wf/hiring_commission_looking_for_character_concept/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-029-reddit": {
+    "id": "contact_point:rd-029-reddit",
+    "type": "contact_point",
+    "label": "rd-029 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/Reddit DM"
+    }
+   },
+   "finding:opp-rd-030": {
+    "id": "finding:opp-rd-030",
+    "type": "finding",
+    "label": "OPP rd-030: Cover art for rap single ($50+)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "single cover art",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wzjk09/hiring_cover_art_for_independent_rap_single_50/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-030-unknown": {
+    "id": "contact_point:rd-030-unknown",
+    "type": "contact_point",
+    "label": "rd-030 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-031": {
+    "id": "finding:opp-rd-031",
+    "type": "finding",
+    "label": "OPP rd-031: Rive character design & animation ($20/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "rive animation",
+     "contact": "comment",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wz0dz4/hiring_rive_character_design_and_animation/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-031-reddit": {
+    "id": "contact_point:rd-031-reddit",
+    "type": "contact_point",
+    "label": "rd-031 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment"
+    }
+   },
+   "finding:opp-rd-032": {
+    "id": "finding:opp-rd-032",
+    "type": "finding",
+    "label": "OPP rd-032: Fantasy gym logo (up to $100)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "fantasy logo design",
+     "contact": "comment",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wytnzn/hiring_fantasyinspired_logo_for_gymcommunity/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-032-reddit": {
+    "id": "contact_point:rd-032-reddit",
+    "type": "contact_point",
+    "label": "rd-032 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment"
+    }
+   },
+   "finding:opp-rd-033": {
+    "id": "finding:opp-rd-033",
+    "type": "finding",
+    "label": "OPP rd-033: UI/UX creator marketplace web app ($30-100/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "UI/UX design for web app",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wypupg/hiring_uiux_designer_for_a_creator_marketplace/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-033-unknown": {
+    "id": "contact_point:rd-033-unknown",
+    "type": "contact_point",
+    "label": "rd-033 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-034": {
+    "id": "finding:opp-rd-034",
+    "type": "finding",
+    "label": "OPP rd-034: UX/UI designer ($50-90/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "UX/UI design",
+     "contact": "comment then DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wyalfa/hiring_uxui_designer_budget_50_90hr/",
+     "status": "manual",
+     "date": "2026-10-05",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-034-reddit": {
+    "id": "contact_point:rd-034-reddit",
+    "type": "contact_point",
+    "label": "rd-034 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment then DM"
+    }
+   },
+   "finding:opp-rd-035": {
+    "id": "finding:opp-rd-035",
+    "type": "finding",
+    "label": "OPP rd-035: Typography tote bag ($100)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "typography design",
+     "contact": "comment",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wxvhiy/hiring_typography_design_artist_for_a_tote_bag/",
+     "status": "manual",
+     "date": "2026-10-05",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-035-reddit": {
+    "id": "contact_point:rd-035-reddit",
+    "type": "contact_point",
+    "label": "rd-035 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment"
+    }
+   },
+   "finding:opp-rd-036": {
+    "id": "finding:opp-rd-036",
+    "type": "finding",
+    "label": "OPP rd-036: Graphic/textile designer ($40)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "textile graphic design",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wxm4c6/looking_for_a_graphictextile_designer_hiring/",
+     "status": "manual",
+     "date": "2026-10-04",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-036-unknown": {
+    "id": "contact_point:rd-036-unknown",
+    "type": "contact_point",
+    "label": "rd-036 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-037": {
+    "id": "finding:opp-rd-037",
+    "type": "finding",
+    "label": "OPP rd-037: Motion designer Meta ad short video ($20/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/DesignJobs",
+     "need": "motion design for meta ad",
+     "contact": "Reddit DM",
+     "url": "https://www.reddit.com/r/DesignJobs/comments/1wwmin2/hiring_motion_designer_meta_ad_short_video/",
+     "status": "manual",
+     "date": "2026-10-03",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-037-unknown": {
+    "id": "contact_point:rd-037-unknown",
+    "type": "contact_point",
+    "label": "rd-037 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "Reddit DM"
+    }
+   },
+   "finding:opp-rd-038": {
+    "id": "finding:opp-rd-038",
+    "type": "finding",
+    "label": "OPP rd-038: Head of Social & Community - PeerMetals ($1000+/mo)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/VirtualAssistant",
+     "need": "social & community management for precious metals startup, remote",
+     "contact": "Reddit DM u/PeerMetals",
+     "url": "https://www.reddit.com/r/VirtualAssistant/comments/1x2gx8r/hiring_head_of_social_community_peermetals/",
+     "status": "manual",
+     "date": "2026-10-10",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "channel:r-virtualassistant": {
+    "id": "channel:r-virtualassistant",
+    "type": "channel",
+    "label": "r/VirtualAssistant",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit"
+    }
+   },
+   "person:poster-reddit-peermetals": {
+    "id": "person:poster-reddit-peermetals",
+    "type": "person",
+    "label": "PeerMetals (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "PeerMetals",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-038-reddit": {
+    "id": "contact_point:rd-038-reddit",
+    "type": "contact_point",
+    "label": "rd-038 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/PeerMetals"
+    }
+   },
+   "finding:opp-rd-039": {
+    "id": "finding:opp-rd-039",
+    "type": "finding",
+    "label": "OPP rd-039: AI transcript editor/corrector ($30/audio hour)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/RemoteJobs",
+     "need": "correct AI transcripts, long-term",
+     "contact": "comment/DM u/Comfortable-Life-639",
+     "url": "https://www.reddit.com/r/RemoteJobs/comments/1wzn6b9/ai_transcript_editorcorrector_pay_30_per_audio/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "channel:r-remotejobs": {
+    "id": "channel:r-remotejobs",
+    "type": "channel",
+    "label": "r/RemoteJobs",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit"
+    }
+   },
+   "person:poster-reddit-comfortable-life-639": {
+    "id": "person:poster-reddit-comfortable-life-639",
+    "type": "person",
+    "label": "Comfortable-Life-639 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Comfortable-Life-639",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-039-reddit": {
+    "id": "contact_point:rd-039-reddit",
+    "type": "contact_point",
+    "label": "rd-039 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/DM u/Comfortable-Life-639"
+    }
+   },
+   "finding:opp-rd-040": {
+    "id": "finding:opp-rd-040",
+    "type": "finding",
+    "label": "OPP rd-040: Remote Cold Caller ($6-7/hr USD, full-time)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/VirtualAssistant",
+     "need": "cold calling",
+     "contact": "comment + Reddit DM u/Every-Lake-1787",
+     "url": "https://www.reddit.com/r/VirtualAssistant/comments/1x0cln3/hiring_remote_cold_caller_67hr_usd_fulltime/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-every-lake-1787": {
+    "id": "person:poster-reddit-every-lake-1787",
+    "type": "person",
+    "label": "Every-Lake-1787 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Every-Lake-1787",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-040-reddit": {
+    "id": "contact_point:rd-040-reddit",
+    "type": "contact_point",
+    "label": "rd-040 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment + Reddit DM u/Every-Lake-1787"
+    }
+   },
+   "finding:opp-rd-041": {
+    "id": "finding:opp-rd-041",
+    "type": "finding",
+    "label": "OPP rd-041: Operations Virtual Assistant full-time ($3-4/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/VirtualAssistant",
+     "need": "ops VA, voice intro via vocaroo",
+     "contact": "Reddit DM u/httpsscole",
+     "url": "https://www.reddit.com/r/VirtualAssistant/comments/1x0av2u/hiring_operations_virtual_assistant_fulltime/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-httpsscole": {
+    "id": "person:poster-reddit-httpsscole",
+    "type": "person",
+    "label": "httpsscole (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "httpsscole",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-041-reddit": {
+    "id": "contact_point:rd-041-reddit",
+    "type": "contact_point",
+    "label": "rd-041 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/httpsscole"
+    }
+   },
+   "finding:opp-rd-042": {
+    "id": "finding:opp-rd-042",
+    "type": "finding",
+    "label": "OPP rd-042: Telemarketer full-time Boogie Team ($6-8/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/RemoteJobs",
+     "need": "telemarketing",
+     "contact": "form link in post",
+     "url": "https://www.reddit.com/r/RemoteJobs/comments/1wzdqzp/hiring_telemarketer_fulltime/",
+     "status": "sent",
+     "date": "2026-10-07",
+     "note": "applied via Boogie Team talent form 2026-10-10 (generic open-application; posting prefers LatAm)"
+    }
+   },
+   "contact_point:rd-042-form": {
+    "id": "contact_point:rd-042-form",
+    "type": "contact_point",
+    "label": "rd-042 via form",
+    "layer": "market",
+    "attrs": {
+     "method": "form",
+     "detail": "form link in post"
+    }
+   },
+   "finding:opp-rd-043": {
+    "id": "finding:opp-rd-043",
+    "type": "finding",
+    "label": "OPP rd-043: Business Development Representative Boogie Team ($5-10/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/RemoteJobs",
+     "need": "BDR outreach",
+     "contact": "form link in post",
+     "url": "https://www.reddit.com/r/RemoteJobs/comments/1wyklny/hiring_business_development_representative/",
+     "status": "sent",
+     "date": "2026-10-06",
+     "note": "applied via Boogie Team talent form 2026-10-10"
+    }
+   },
+   "contact_point:rd-043-form": {
+    "id": "contact_point:rd-043-form",
+    "type": "contact_point",
+    "label": "rd-043 via form",
+    "layer": "market",
+    "attrs": {
+     "method": "form",
+     "detail": "form link in post"
+    }
+   },
+   "finding:opp-rd-044": {
+    "id": "finding:opp-rd-044",
+    "type": "finding",
+    "label": "OPP rd-044: Jr Social Media Manager remote ($16.83-24/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/RemoteJobs",
+     "need": "junior social media management",
+     "contact": "form via skipthedrive link in post",
+     "url": "https://www.reddit.com/r/RemoteJobs/comments/1wzx25l/jr_social_media_manager_remote_us_16832404hr/",
+     "status": "rejected",
+     "date": "2026-10-07",
+     "note": "form application - filling"
+    }
+   },
+   "contact_point:rd-044-form": {
+    "id": "contact_point:rd-044-form",
+    "type": "contact_point",
+    "label": "rd-044 via form",
+    "layer": "market",
+    "attrs": {
+     "method": "form",
+     "detail": "form via skipthedrive link in post"
+    }
+   },
+   "finding:opp-rd-045": {
+    "id": "finding:opp-rd-045",
+    "type": "finding",
+    "label": "OPP rd-045: Cold call California businesses ($25/batch of leads)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "cold calling batches",
+     "contact": "comment/Reddit DM u/Aesthetic_af",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x1zov7/task_cold_call_a_batch_of_businesses_in_california/",
+     "status": "manual",
+     "date": "2026-10-09",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "channel:r-slavelabour": {
+    "id": "channel:r-slavelabour",
+    "type": "channel",
+    "label": "r/slavelabour",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit"
+    }
+   },
+   "person:poster-reddit-aesthetic-af": {
+    "id": "person:poster-reddit-aesthetic-af",
+    "type": "person",
+    "label": "Aesthetic_af (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Aesthetic_af",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-045-reddit": {
+    "id": "contact_point:rd-045-reddit",
+    "type": "contact_point",
+    "label": "rd-045 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/Reddit DM u/Aesthetic_af"
+    }
+   },
+   "finding:opp-rd-046": {
+    "id": "finding:opp-rd-046",
+    "type": "finding",
+    "label": "OPP rd-046: Freelancers for easy long-term tasks ($2/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "easy long term tasks",
+     "contact": "Reddit DM u/Tradertoday",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x0yhbo/task_freelancers_needed_for_easy_long_term_tasks/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-tradertoday": {
+    "id": "person:poster-reddit-tradertoday",
+    "type": "person",
+    "label": "Tradertoday (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Tradertoday",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-046-reddit": {
+    "id": "contact_point:rd-046-reddit",
+    "type": "contact_point",
+    "label": "rd-046 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/Tradertoday"
+    }
+   },
+   "finding:opp-rd-047": {
+    "id": "finding:opp-rd-047",
+    "type": "finding",
+    "label": "OPP rd-047: Marketing work NSFW content",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "marketing for NSFW content",
+     "contact": "Reddit DM u/Malubu",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x0m0k3/task_marketing_work_nsfw_content/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-malubu": {
+    "id": "person:poster-reddit-malubu",
+    "type": "person",
+    "label": "Malubu (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Malubu",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-047-reddit": {
+    "id": "contact_point:rd-047-reddit",
+    "type": "contact_point",
+    "label": "rd-047 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/Malubu"
+    }
+   },
+   "finding:opp-rd-048": {
+    "id": "finding:opp-rd-048",
+    "type": "finding",
+    "label": "OPP rd-048: French video transliteration to English (\u00a330)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "transliterate French video to English",
+     "contact": "comment/Reddit DM u/SmallEdge6846",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x0e4ci/task_paid_need_french_video_transliteration_into/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-smalledge6846": {
+    "id": "person:poster-reddit-smalledge6846",
+    "type": "person",
+    "label": "SmallEdge6846 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "SmallEdge6846",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-048-reddit": {
+    "id": "contact_point:rd-048-reddit",
+    "type": "contact_point",
+    "label": "rd-048 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/Reddit DM u/SmallEdge6846"
+    }
+   },
+   "finding:opp-rd-049": {
+    "id": "finding:opp-rd-049",
+    "type": "finding",
+    "label": "OPP rd-049: Extract phone numbers (pay n/s)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "phone number extraction",
+     "contact": "comment/Reddit DM u/No-Silver5990",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x0cukx/task_looking_for_someone_to_extract_phone_numbers/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-no-silver5990": {
+    "id": "person:poster-reddit-no-silver5990",
+    "type": "person",
+    "label": "No-Silver5990 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "No-Silver5990",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-049-reddit": {
+    "id": "contact_point:rd-049-reddit",
+    "type": "contact_point",
+    "label": "rd-049 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/Reddit DM u/No-Silver5990"
+    }
+   },
+   "finding:opp-rd-050": {
+    "id": "finding:opp-rd-050",
+    "type": "finding",
+    "label": "OPP rd-050: Community Engagement Associate ($10/task)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "community engagement micro-gig",
+     "contact": "comment then DM u/Sad_Ad7141",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1x06ao9/task_flexible_microgig_community_engagement/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-sad-ad7141": {
+    "id": "person:poster-reddit-sad-ad7141",
+    "type": "person",
+    "label": "Sad_Ad7141 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Sad_Ad7141",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-050-reddit": {
+    "id": "contact_point:rd-050-reddit",
+    "type": "contact_point",
+    "label": "rd-050 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment then DM u/Sad_Ad7141"
+    }
+   },
+   "finding:opp-rd-051": {
+    "id": "finding:opp-rd-051",
+    "type": "finding",
+    "label": "OPP rd-051: Music writers ($5/article)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "music writing",
+     "contact": "comment/bid + DM u/dtiforadults",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1wz2f1s/task_music_writers_needed_5piece/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-dtiforadults": {
+    "id": "person:poster-reddit-dtiforadults",
+    "type": "person",
+    "label": "dtiforadults (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "dtiforadults",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-051-reddit": {
+    "id": "contact_point:rd-051-reddit",
+    "type": "contact_point",
+    "label": "rd-051 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/bid + DM u/dtiforadults"
+    }
+   },
+   "finding:opp-rd-052": {
+    "id": "finding:opp-rd-052",
+    "type": "finding",
+    "label": "OPP rd-052: Instagram reel editor (\u20b910000/mo, 2h/day)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "reel editing",
+     "contact": "comments/Reddit DM u/tara_kaun_hai",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1wyv746/task_hiring_an_instagram_reel_editor/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-tara-kaun-hai": {
+    "id": "person:poster-reddit-tara-kaun-hai",
+    "type": "person",
+    "label": "tara_kaun_hai (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "tara_kaun_hai",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-052-reddit": {
+    "id": "contact_point:rd-052-reddit",
+    "type": "contact_point",
+    "label": "rd-052 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comments/Reddit DM u/tara_kaun_hai"
+    }
+   },
+   "finding:opp-rd-053": {
+    "id": "finding:opp-rd-053",
+    "type": "finding",
+    "label": "OPP rd-053: Photoshop 3 characters into Ben 10 image",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "image edit",
+     "contact": "comment/Reddit DM u/Gonya12",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1wymk3p/task_photoshop_3_corrected_characters_into/",
+     "status": "manual",
+     "date": "2026-10-05",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-gonya12": {
+    "id": "person:poster-reddit-gonya12",
+    "type": "person",
+    "label": "Gonya12 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Gonya12",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-053-reddit": {
+    "id": "contact_point:rd-053-reddit",
+    "type": "contact_point",
+    "label": "rd-053 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/Reddit DM u/Gonya12"
+    }
+   },
+   "finding:opp-rd-054": {
+    "id": "finding:opp-rd-054",
+    "type": "finding",
+    "label": "OPP rd-054: Make phone calls ($50/call + $100+/client)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "phone calls, PayPal",
+     "contact": "comment + DM u/Heidi_PB",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1wycw1i/task_make_phone_calls_50call/",
+     "status": "manual",
+     "date": "2026-10-05",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-heidi-pb": {
+    "id": "person:poster-reddit-heidi-pb",
+    "type": "person",
+    "label": "Heidi_PB (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Heidi_PB",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-054-reddit": {
+    "id": "contact_point:rd-054-reddit",
+    "type": "contact_point",
+    "label": "rd-054 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment + DM u/Heidi_PB"
+    }
+   },
+   "finding:opp-rd-055": {
+    "id": "finding:opp-rd-055",
+    "type": "finding",
+    "label": "OPP rd-055: VA Instagram Content Curator ($2/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "instagram content curation",
+     "contact": "Reddit DM u/DevilwoodLighthouse (say 'circle')",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1wwvy5p/task_virtual_assistant_instagram_content_curator/",
+     "status": "manual",
+     "date": "2026-10-03",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-devilwoodlighthouse": {
+    "id": "person:poster-reddit-devilwoodlighthouse",
+    "type": "person",
+    "label": "DevilwoodLighthouse (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "DevilwoodLighthouse",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-055-reddit": {
+    "id": "contact_point:rd-055-reddit",
+    "type": "contact_point",
+    "label": "rd-055 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/DevilwoodLighthouse (say 'circle')"
+    }
+   },
+   "finding:opp-rd-056": {
+    "id": "finding:opp-rd-056",
+    "type": "finding",
+    "label": "OPP rd-056: YouTube video & thumbnail ($5/video)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/slavelabour",
+     "need": "video + thumbnail creation",
+     "contact": "comments/Reddit DM u/Lasting_Greatness",
+     "url": "https://www.reddit.com/r/slavelabour/comments/1wwuwxe/task_need_someone_to_create_youtube_video/",
+     "status": "manual",
+     "date": "2026-10-03",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-lasting-greatness": {
+    "id": "person:poster-reddit-lasting-greatness",
+    "type": "person",
+    "label": "Lasting_Greatness (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Lasting_Greatness",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-056-reddit": {
+    "id": "contact_point:rd-056-reddit",
+    "type": "contact_point",
+    "label": "rd-056 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comments/Reddit DM u/Lasting_Greatness"
+    }
+   },
+   "finding:opp-rd-057": {
+    "id": "finding:opp-rd-057",
+    "type": "finding",
+    "label": "OPP rd-057: Content creators ($10/video + $1/1k views + 15%)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "online content creation",
+     "contact": "contact@ironstonedesign.com / Reddit DM u/lifebutton",
+     "url": "https://www.reddit.com/r/forhire/comments/1x1a6ch/hiring_online_looking_for_content_creators/",
+     "status": "sent",
+     "date": "2026-10-09",
+     "note": "EMAIL NOW"
+    }
+   },
+   "person:poster-reddit-lifebutton": {
+    "id": "person:poster-reddit-lifebutton",
+    "type": "person",
+    "label": "lifebutton (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "lifebutton",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-057-reddit": {
+    "id": "contact_point:rd-057-reddit",
+    "type": "contact_point",
+    "label": "rd-057 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "contact@ironstonedesign.com / Reddit DM u/lifebutton"
+    }
+   },
+   "finding:opp-rd-058": {
+    "id": "finding:opp-rd-058",
+    "type": "finding",
+    "label": "OPP rd-058: AI Video Creator MiniMax H3 ($15/video test)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "AI video creation/editing",
+     "contact": "Reddit DM u/Darshan_only",
+     "url": "https://www.reddit.com/r/forhire/comments/1x0dpfj/hiring_ai_video_creator_editor_minimax_h3_mature/",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-darshan-only": {
+    "id": "person:poster-reddit-darshan-only",
+    "type": "person",
+    "label": "Darshan_only (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Darshan_only",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-058-reddit": {
+    "id": "contact_point:rd-058-reddit",
+    "type": "contact_point",
+    "label": "rd-058 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/Darshan_only"
+    }
+   },
+   "finding:opp-rd-059": {
+    "id": "finding:opp-rd-059",
+    "type": "finding",
+    "label": "OPP rd-059: Flexible side gig community engagement ($10/task)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "community engagement",
+     "contact": "comment then DM u/Sad_Ad7141",
+     "url": "https://www.reddit.com/r/forhire/comments/1x06kt0/hiring_flexible_side_gig_community_engagement_10/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "contact_point:rd-059-reddit": {
+    "id": "contact_point:rd-059-reddit",
+    "type": "contact_point",
+    "label": "rd-059 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment then DM u/Sad_Ad7141"
+    }
+   },
+   "finding:opp-rd-060": {
+    "id": "finding:opp-rd-060",
+    "type": "finding",
+    "label": "OPP rd-060: Beginner sales interns remote ($18)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "sales intern",
+     "contact": "Discord harley_quinn1367",
+     "url": "https://www.reddit.com/r/forhire/comments/1wzpyve/hiring_beginner_sales_interns_remote_no/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "needs Discord"
+    }
+   },
+   "person:poster-discord-harley-quinn1367": {
+    "id": "person:poster-discord-harley-quinn1367",
+    "type": "person",
+    "label": "harley_quinn1367 (discord)",
+    "layer": "human",
+    "attrs": {
+     "handle": "harley_quinn1367",
+     "method": "discord"
+    }
+   },
+   "contact_point:rd-060-discord": {
+    "id": "contact_point:rd-060-discord",
+    "type": "contact_point",
+    "label": "rd-060 via discord",
+    "layer": "market",
+    "attrs": {
+     "method": "discord",
+     "detail": "Discord harley_quinn1367"
+    }
+   },
+   "finding:opp-rd-061": {
+    "id": "finding:opp-rd-061",
+    "type": "finding",
+    "label": "OPP rd-061: Cold caller Australian businesses ($75 AUD/50 + $10/lead)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "cold calling",
+     "contact": "Reddit DM u/Jolly_Letterhead_721",
+     "url": "https://www.reddit.com/r/forhire/comments/1wzowhc/hiring_cold_caller_for_australian_local_businesses/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-jolly-letterhead-721": {
+    "id": "person:poster-reddit-jolly-letterhead-721",
+    "type": "person",
+    "label": "Jolly_Letterhead_721 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Jolly_Letterhead_721",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-061-reddit": {
+    "id": "contact_point:rd-061-reddit",
+    "type": "contact_point",
+    "label": "rd-061 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/Jolly_Letterhead_721"
+    }
+   },
+   "finding:opp-rd-062": {
+    "id": "finding:opp-rd-062",
+    "type": "finding",
+    "label": "OPP rd-062: Paid Ads + Client Manager ($400/mo/account)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "paid ads management, financial advisor niche",
+     "contact": "Reddit DM u/Skyshaard",
+     "url": "https://www.reddit.com/r/forhire/comments/1wzkvzs/hiring_paid_ads_client_manager_financial_advisor/",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-skyshaard": {
+    "id": "person:poster-reddit-skyshaard",
+    "type": "person",
+    "label": "Skyshaard (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "Skyshaard",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-062-reddit": {
+    "id": "contact_point:rd-062-reddit",
+    "type": "contact_point",
+    "label": "rd-062 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/Skyshaard"
+    }
+   },
+   "finding:opp-rd-063": {
+    "id": "finding:opp-rd-063",
+    "type": "finding",
+    "label": "OPP rd-063: Senior Full Stack Developer marketplace ($40/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "full-stack dev",
+     "contact": "comment/Reddit DM u/IlIlllIIllIII",
+     "url": "https://www.reddit.com/r/forhire/comments/1wzag88/hiring_senior_full_stack_developer_for/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-ilillliilliii": {
+    "id": "person:poster-reddit-ilillliilliii",
+    "type": "person",
+    "label": "IlIlllIIllIII (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "IlIlllIIllIII",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-063-reddit": {
+    "id": "contact_point:rd-063-reddit",
+    "type": "contact_point",
+    "label": "rd-063 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "comment/Reddit DM u/IlIlllIIllIII"
+    }
+   },
+   "finding:opp-rd-064": {
+    "id": "finding:opp-rd-064",
+    "type": "finding",
+    "label": "OPP rd-064: AI Video Creator/Animator 58-min cinematic ($340)",
+    "layer": "market",
+    "attrs": {
+     "board": "reddit",
+     "sub": "r/forhire",
+     "need": "AI video creation",
+     "contact": "Reddit DM u/VENOMs97",
+     "url": "https://www.reddit.com/r/forhire/comments/1wz9g57/hiring_ai_video_creator_animator_for_58minute/",
+     "status": "manual",
+     "date": "2026-10-06",
+     "note": "queued for Reddit DM"
+    }
+   },
+   "person:poster-reddit-venoms97": {
+    "id": "person:poster-reddit-venoms97",
+    "type": "person",
+    "label": "VENOMs97 (reddit)",
+    "layer": "human",
+    "attrs": {
+     "handle": "VENOMs97",
+     "method": "reddit"
+    }
+   },
+   "contact_point:rd-064-reddit": {
+    "id": "contact_point:rd-064-reddit",
+    "type": "contact_point",
+    "label": "rd-064 via reddit",
+    "layer": "market",
+    "attrs": {
+     "method": "reddit",
+     "detail": "Reddit DM u/VENOMs97"
+    }
+   },
+   "finding:opp-agg-001": {
+    "id": "finding:opp-agg-001",
+    "type": "finding",
+    "label": "OPP agg-001: IT Support Analyst I - Remote (Velera, $19-24/hr)",
+    "layer": "market",
+    "attrs": {
+     "board": "aggregator",
+     "sub": "remoteworkoffer",
+     "need": "remote IT support analyst",
+     "contact": "https://remoteworkoffer.com/job/vsJZ2M",
+     "url": "https://remoteworkoffer.com/job/vsJZ2M",
+     "status": "manual",
+     "date": "2026-10-07",
+     "note": "corporate application, needs resume"
+    }
+   },
+   "channel:remoteworkoffer": {
+    "id": "channel:remoteworkoffer",
+    "type": "channel",
+    "label": "remoteworkoffer",
+    "layer": "market",
+    "attrs": {
+     "board": "aggregator"
+    }
+   },
+   "contact_point:agg-001-unknown": {
+    "id": "contact_point:agg-001-unknown",
+    "type": "contact_point",
+    "label": "agg-001 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "https://remoteworkoffer.com/job/vsJZ2M"
+    }
+   },
+   "finding:opp-agg-002": {
+    "id": "finding:opp-agg-002",
+    "type": "finding",
+    "label": "OPP agg-002: Appointment Setter - Travel Remote ($46-85K/yr)",
+    "layer": "market",
+    "attrs": {
+     "board": "aggregator",
+     "sub": "remoteworkoffer",
+     "need": "remote appointment setting",
+     "contact": "https://remoteworkoffer.com/job/ojok5v",
+     "url": "https://remoteworkoffer.com/job/ojok5v",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "corporate application, needs resume"
+    }
+   },
+   "contact_point:agg-002-unknown": {
+    "id": "contact_point:agg-002-unknown",
+    "type": "contact_point",
+    "label": "agg-002 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "https://remoteworkoffer.com/job/ojok5v"
+    }
+   },
+   "finding:opp-agg-003": {
+    "id": "finding:opp-agg-003",
+    "type": "finding",
+    "label": "OPP agg-003: BDR (Bonterra Tech, $50-60K/yr)",
+    "layer": "market",
+    "attrs": {
+     "board": "aggregator",
+     "sub": "remoteworkoffer",
+     "need": "business development rep",
+     "contact": "https://remoteworkoffer.com/job/uZsCjU",
+     "url": "https://remoteworkoffer.com/job/uZsCjU",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "corporate application, needs resume"
+    }
+   },
+   "contact_point:agg-003-unknown": {
+    "id": "contact_point:agg-003-unknown",
+    "type": "contact_point",
+    "label": "agg-003 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "https://remoteworkoffer.com/job/uZsCjU"
+    }
+   },
+   "finding:opp-agg-004": {
+    "id": "finding:opp-agg-004",
+    "type": "finding",
+    "label": "OPP agg-004: BDR (Newfold Digital, $51-95K/yr)",
+    "layer": "market",
+    "attrs": {
+     "board": "aggregator",
+     "sub": "remoteworkoffer",
+     "need": "business development rep",
+     "contact": "https://remoteworkoffer.com/job/eGQCYj",
+     "url": "https://remoteworkoffer.com/job/eGQCYj",
+     "status": "manual",
+     "date": "2026-10-08",
+     "note": "corporate application, needs resume"
+    }
+   },
+   "contact_point:agg-004-unknown": {
+    "id": "contact_point:agg-004-unknown",
+    "type": "contact_point",
+    "label": "agg-004 via unknown",
+    "layer": "market",
+    "attrs": {
+     "method": "unknown",
+     "detail": "https://remoteworkoffer.com/job/eGQCYj"
+    }
+   }
+  },
+  "edges": [
+   {
+    "from": "finding:opp-cl-001",
+    "to": "channel:craigslist",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/maple-ridge-freelancer-needed-youtube/pycnz637vvLo5kRsEhMf4C",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-email-4a5cc36b1b263f268d5c3eea05c220b6-gigs-cr",
+    "to": "finding:opp-cl-001",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/maple-ridge-freelancer-needed-youtube/pycnz637vvLo5kRsEhMf4C",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-cl-001",
+    "to": "contact_point:cl-001-email",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/maple-ridge-freelancer-needed-youtube/pycnz637vvLo5kRsEhMf4C",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-cl-002",
+    "to": "channel:craigslist",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/downtown-toronto-developer-wanted-for/5V99igH9LbkZhNpr2z6M4w",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-email-e1c514360f1c3ebda77ce5544156b8f4-gigs-cr",
+    "to": "finding:opp-cl-002",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/downtown-toronto-developer-wanted-for/5V99igH9LbkZhNpr2z6M4w",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-cl-002",
+    "to": "contact_point:cl-002-email",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/downtown-toronto-developer-wanted-for/5V99igH9LbkZhNpr2z6M4w",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-cl-003",
+    "to": "channel:craigslist",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/grimsby-need-help-with-outlook-etc/ghwNHwXonjTPzEta5xYZXu",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-cl-003",
+    "to": "contact_point:cl-003-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/grimsby-need-help-with-outlook-etc/ghwNHwXonjTPzEta5xYZXu",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-001",
+    "to": "channel:craigslist",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/vancouver-vancouver-players-wanted-to/6WehFbCtP6XUKKuiq4SnjK",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-email-4816b7810c163b5fb25705c09e2d46f7-gigs-cr",
+    "to": "finding:opp-bc-001",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/vancouver-vancouver-players-wanted-to/6WehFbCtP6XUKKuiq4SnjK",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-001",
+    "to": "contact_point:bc-001-email",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/vancouver-vancouver-players-wanted-to/6WehFbCtP6XUKKuiq4SnjK",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-002",
+    "to": "channel:craigslist",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/maple-ridge-freelancer-needed-youtube/pycnz637vvLo5kRsEhMf4C",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-002",
+    "to": "contact_point:bc-002-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/maple-ridge-freelancer-needed-youtube/pycnz637vvLo5kRsEhMf4C",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-003",
+    "to": "channel:saltspringexchange",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://saltspringexchange.com/list/tech-tutors-needed/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-email-info-saltspringliteracy-org",
+    "to": "finding:opp-bc-003",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://saltspringexchange.com/list/tech-tutors-needed/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-003",
+    "to": "contact_point:bc-003-email",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://saltspringexchange.com/list/tech-tutors-needed/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-004",
+    "to": "channel:saltspringexchange",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://saltspringexchange.com/list/help-with-website-using-squarespace/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-004",
+    "to": "contact_point:bc-004-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://saltspringexchange.com/list/help-with-website-using-squarespace/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-005",
+    "to": "channel:used-ca",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.used.ca/bc/help-wanted/haskell-guru-senior-programersystem-analyst-/b31cae475bb34e0387275a98edda",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-bc-005",
+    "to": "contact_point:bc-005-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.used.ca/bc/help-wanted/haskell-guru-senior-programersystem-analyst-/b31cae475bb34e0387275a98edda",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-001",
+    "to": "channel:reddit-r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x2i42y/task_hiring_full_time_editors/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-001",
+    "to": "contact_point:rd-001-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x2i42y/task_hiring_full_time_editors/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-002",
+    "to": "channel:reddit-r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x240y2/task_looking_for_someone_to_create_my_90_static/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-002",
+    "to": "contact_point:rd-002-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x240y2/task_looking_for_someone_to_create_my_90_static/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-003",
+    "to": "channel:reddit-r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x233fk/task_looking_for_a_creative_graphic_designer_15/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-003",
+    "to": "contact_point:rd-003-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x233fk/task_looking_for_a_creative_graphic_designer_15/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-004",
+    "to": "channel:reddit-r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0i9of/task_looking_for_a_quality_control_person_for/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-004",
+    "to": "contact_point:rd-004-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0i9of/task_looking_for_a_quality_control_person_for/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-005",
+    "to": "channel:reddit-r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0fee1/task_looking_for_story_writers_for_50k_sub_channel/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-discord-og8286",
+    "to": "finding:opp-rd-005",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0fee1/task_looking_for_story_writers_for_50k_sub_channel/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-005",
+    "to": "contact_point:rd-005-discord",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0fee1/task_looking_for_story_writers_for_50k_sub_channel/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-006",
+    "to": "channel:reddit-r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x1gmzx/hiring_certified_cybersecurity_freelancer/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-006",
+    "to": "contact_point:rd-006-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x1gmzx/hiring_certified_cybersecurity_freelancer/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-007",
+    "to": "channel:reddit-r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x17axp/hiring_woocommercestripe_subscription_migration/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-007",
+    "to": "contact_point:rd-007-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x17axp/hiring_woocommercestripe_subscription_migration/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-008",
+    "to": "channel:reddit-r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x0tizk/hiring_it_support_virtual_assistant_remote/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-008",
+    "to": "contact_point:rd-008-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x0tizk/hiring_it_support_virtual_assistant_remote/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-009",
+    "to": "channel:reddit-r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x0bnle/hiring_freelance_social_media_manager_for_ios/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-form-google-form",
+    "to": "finding:opp-rd-009",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x0bnle/hiring_freelance_social_media_manager_for_ios/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-009",
+    "to": "contact_point:rd-009-form",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x0bnle/hiring_freelance_social_media_manager_for_ios/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-010",
+    "to": "channel:reddit-r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x02zyk/hiring_youtube_thumbnail_designers_for_b2b/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-form-google-form",
+    "to": "finding:opp-rd-010",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x02zyk/hiring_youtube_thumbnail_designers_for_b2b/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-010",
+    "to": "contact_point:rd-010-form",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x02zyk/hiring_youtube_thumbnail_designers_for_b2b/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-001",
+    "to": "channel:kijiji",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-volunteers/mississauga-peel-region/android-computer-volunteer-help-clear-up-issues-person-n-diff/1744204056",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-kijiji-in-app-message",
+    "to": "finding:opp-kj-001",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-volunteers/mississauga-peel-region/android-computer-volunteer-help-clear-up-issues-person-n-diff/1744204056",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-001",
+    "to": "contact_point:kj-001-kijiji",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-volunteers/mississauga-peel-region/android-computer-volunteer-help-clear-up-issues-person-n-diff/1744204056",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-002",
+    "to": "channel:kijiji",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-accounting-management-jobs/markham-york-region/quickbooks-online-tutor-wanted/1744098963",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-kijiji-in-app-message",
+    "to": "finding:opp-kj-002",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-accounting-management-jobs/markham-york-region/quickbooks-online-tutor-wanted/1744098963",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-002",
+    "to": "contact_point:kj-002-kijiji",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-accounting-management-jobs/markham-york-region/quickbooks-online-tutor-wanted/1744098963",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-003",
+    "to": "channel:kijiji",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-office-manager-receptionist-jobs/mississauga-peel-region/office-organization-2-5-days/1744471460",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-kijiji-in-app-message",
+    "to": "finding:opp-kj-003",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-office-manager-receptionist-jobs/mississauga-peel-region/office-organization-2-5-days/1744471460",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-003",
+    "to": "contact_point:kj-003-kijiji",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-office-manager-receptionist-jobs/mississauga-peel-region/office-organization-2-5-days/1744471460",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-004",
+    "to": "channel:kijiji",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-sales-retail-jobs/city-of-toronto/need-an-agent-for-selling-on-social-media-marketplacess/1743830774",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-kijiji-in-app-message",
+    "to": "finding:opp-kj-004",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-sales-retail-jobs/city-of-toronto/need-an-agent-for-selling-on-social-media-marketplacess/1743830774",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-004",
+    "to": "contact_point:kj-004-kijiji",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-sales-retail-jobs/city-of-toronto/need-an-agent-for-selling-on-social-media-marketplacess/1743830774",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-005",
+    "to": "channel:kijiji",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-laptops/city-of-halifax/laptop-trouble-and-help-needed/1744488089",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-kijiji-in-app-message",
+    "to": "finding:opp-kj-005",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-laptops/city-of-halifax/laptop-trouble-and-help-needed/1744488089",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-kj-005",
+    "to": "contact_point:kj-005-kijiji",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.kijiji.ca/v-laptops/city-of-halifax/laptop-trouble-and-help-needed/1744488089",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-clj-001",
+    "to": "channel:craigslist-jobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/vancouver-ai-content-creator/rxkoJozQxxmRUGo2wBY7hx",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-email-1ff40c9d11b23002afd80e8c5e60a3be-job-cra",
+    "to": "finding:opp-clj-001",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/vancouver-ai-content-creator/rxkoJozQxxmRUGo2wBY7hx",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-clj-001",
+    "to": "contact_point:clj-001-email",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.craigslist.org/view/d/vancouver-ai-content-creator/rxkoJozQxxmRUGo2wBY7hx",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-011",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x2ih10/hiring_gtm_for_an_earlystage_b2b_marketplace_paid/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-working-number-783",
+    "to": "finding:opp-rd-011",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x2ih10/hiring_gtm_for_an_earlystage_b2b_marketplace_paid/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-011",
+    "to": "contact_point:rd-011-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x2ih10/hiring_gtm_for_an_earlystage_b2b_marketplace_paid/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-012",
+    "to": "channel:r-hireawriter",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1x2e0z1/hiring_youtube_scriptwriter_for_maritime_history/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-form-google-form",
+    "to": "finding:opp-rd-012",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1x2e0z1/hiring_youtube_scriptwriter_for_maritime_history/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-012",
+    "to": "contact_point:rd-012-form",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1x2e0z1/hiring_youtube_scriptwriter_for_maritime_history/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-013",
+    "to": "channel:r-hireawriter",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1x0g9a1/hiring_reddit_writer_for_treatment_access/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-claro-93",
+    "to": "finding:opp-rd-013",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1x0g9a1/hiring_reddit_writer_for_treatment_access/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-013",
+    "to": "contact_point:rd-013-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1x0g9a1/hiring_reddit_writer_for_treatment_access/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-014",
+    "to": "channel:r-hireawriter",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1wyh9ak/hiring_editing_manager_for_meta_ads_agency_remote/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-born-thought-4472",
+    "to": "finding:opp-rd-014",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1wyh9ak/hiring_editing_manager_for_meta_ads_agency_remote/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-014",
+    "to": "contact_point:rd-014-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/HireaWriter/comments/1wyh9ak/hiring_editing_manager_for_meta_ads_agency_remote/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-015",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x0u5uz/hiring_logo_for_an_indie_dark_fantasy_game_studio/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-email-hello-lostwoodgames-com",
+    "to": "finding:opp-rd-015",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x0u5uz/hiring_logo_for_an_indie_dark_fantasy_game_studio/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-015",
+    "to": "contact_point:rd-015-email",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x0u5uz/hiring_logo_for_an_indie_dark_fantasy_game_studio/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-016",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x0ms2e/hiring_looking_for_a_uiux_designer_for_freelance/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-email-sortexdev-outlook-com",
+    "to": "finding:opp-rd-016",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x0ms2e/hiring_looking_for_a_uiux_designer_for_freelance/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-016",
+    "to": "contact_point:rd-016-email",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x0ms2e/hiring_looking_for_a_uiux_designer_for_freelance/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-017",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wzc5p6/hiring_freelance_designer_beauty_social_web_remote/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-form-google-form",
+    "to": "finding:opp-rd-017",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wzc5p6/hiring_freelance_designer_beauty_social_web_remote/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-017",
+    "to": "contact_point:rd-017-form",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wzc5p6/hiring_freelance_designer_beauty_social_web_remote/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-018",
+    "to": "channel:r-videoediting",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VideoEditing/comments/1x020a7/iso_wedding_video_editor_ongoing_work_2627_50hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-018",
+    "to": "contact_point:rd-018-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VideoEditing/comments/1x020a7/iso_wedding_video_editor_ongoing_work_2627_50hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-019",
+    "to": "channel:r-videoediting",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VideoEditing/comments/1wz1cey/hiring_premiere_pro_video_editor_for_podcasts_10/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-019",
+    "to": "contact_point:rd-019-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VideoEditing/comments/1wz1cey/hiring_premiere_pro_video_editor_for_podcasts_10/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-020",
+    "to": "channel:r-videoediting",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VideoEditing/comments/1wxsfzt/hiring_a_onlyfans_video_editor_15hr_of_footage/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-020",
+    "to": "contact_point:rd-020-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VideoEditing/comments/1wxsfzt/hiring_a_onlyfans_video_editor_15hr_of_footage/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-021",
+    "to": "channel:r-videoediting",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VideoEditing/comments/1wx9g08/hiring_a_capcut_editor_15hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-021",
+    "to": "contact_point:rd-021-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VideoEditing/comments/1wx9g08/hiring_a_capcut_editor_15hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-022",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x27w34/hiring_band_logo/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-022",
+    "to": "contact_point:rd-022-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x27w34/hiring_band_logo/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-023",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x1z5kp/hiring_logo_wrap_for_food_trailer_2000_budget/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-023",
+    "to": "contact_point:rd-023-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x1z5kp/hiring_logo_wrap_for_food_trailer_2000_budget/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-024",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x1mxxq/hiring_uiux_designer_for_mobile_app_design_review/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-024",
+    "to": "contact_point:rd-024-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x1mxxq/hiring_uiux_designer_for_mobile_app_design_review/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-025",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x1f9zq/for_hire_looking_for_a_graphic_designer_for_quick/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-025",
+    "to": "contact_point:rd-025-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x1f9zq/for_hire_looking_for_a_graphic_designer_for_quick/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-026",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x11ua4/hiring_looking_for_web_designer/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-026",
+    "to": "contact_point:rd-026-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x11ua4/hiring_looking_for_web_designer/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-027",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x116gr/hiring_logo_editing/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-027",
+    "to": "contact_point:rd-027-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x116gr/hiring_logo_editing/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-028",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x0vkj1/hiring_osrs_artistdesigner_for_youtube_branding/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-028",
+    "to": "contact_point:rd-028-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1x0vkj1/hiring_osrs_artistdesigner_for_youtube_branding/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-029",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wzr4wf/hiring_commission_looking_for_character_concept/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-029",
+    "to": "contact_point:rd-029-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wzr4wf/hiring_commission_looking_for_character_concept/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-030",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wzjk09/hiring_cover_art_for_independent_rap_single_50/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-030",
+    "to": "contact_point:rd-030-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wzjk09/hiring_cover_art_for_independent_rap_single_50/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-031",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wz0dz4/hiring_rive_character_design_and_animation/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-031",
+    "to": "contact_point:rd-031-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wz0dz4/hiring_rive_character_design_and_animation/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-032",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wytnzn/hiring_fantasyinspired_logo_for_gymcommunity/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-032",
+    "to": "contact_point:rd-032-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wytnzn/hiring_fantasyinspired_logo_for_gymcommunity/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-033",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wypupg/hiring_uiux_designer_for_a_creator_marketplace/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-033",
+    "to": "contact_point:rd-033-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wypupg/hiring_uiux_designer_for_a_creator_marketplace/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-034",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wyalfa/hiring_uxui_designer_budget_50_90hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-034",
+    "to": "contact_point:rd-034-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wyalfa/hiring_uxui_designer_budget_50_90hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-035",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wxvhiy/hiring_typography_design_artist_for_a_tote_bag/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-035",
+    "to": "contact_point:rd-035-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wxvhiy/hiring_typography_design_artist_for_a_tote_bag/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-036",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wxm4c6/looking_for_a_graphictextile_designer_hiring/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-036",
+    "to": "contact_point:rd-036-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wxm4c6/looking_for_a_graphictextile_designer_hiring/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-037",
+    "to": "channel:r-designjobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wwmin2/hiring_motion_designer_meta_ad_short_video/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-037",
+    "to": "contact_point:rd-037-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/DesignJobs/comments/1wwmin2/hiring_motion_designer_meta_ad_short_video/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-038",
+    "to": "channel:r-virtualassistant",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x2gx8r/hiring_head_of_social_community_peermetals/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-peermetals",
+    "to": "finding:opp-rd-038",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x2gx8r/hiring_head_of_social_community_peermetals/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-038",
+    "to": "contact_point:rd-038-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x2gx8r/hiring_head_of_social_community_peermetals/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-039",
+    "to": "channel:r-remotejobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzn6b9/ai_transcript_editorcorrector_pay_30_per_audio/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-comfortable-life-639",
+    "to": "finding:opp-rd-039",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzn6b9/ai_transcript_editorcorrector_pay_30_per_audio/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-039",
+    "to": "contact_point:rd-039-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzn6b9/ai_transcript_editorcorrector_pay_30_per_audio/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-040",
+    "to": "channel:r-virtualassistant",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x0cln3/hiring_remote_cold_caller_67hr_usd_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-every-lake-1787",
+    "to": "finding:opp-rd-040",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x0cln3/hiring_remote_cold_caller_67hr_usd_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-040",
+    "to": "contact_point:rd-040-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x0cln3/hiring_remote_cold_caller_67hr_usd_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-041",
+    "to": "channel:r-virtualassistant",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x0av2u/hiring_operations_virtual_assistant_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-httpsscole",
+    "to": "finding:opp-rd-041",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x0av2u/hiring_operations_virtual_assistant_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-041",
+    "to": "contact_point:rd-041-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/VirtualAssistant/comments/1x0av2u/hiring_operations_virtual_assistant_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-042",
+    "to": "channel:r-remotejobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzdqzp/hiring_telemarketer_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-form-google-form",
+    "to": "finding:opp-rd-042",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzdqzp/hiring_telemarketer_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-042",
+    "to": "contact_point:rd-042-form",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzdqzp/hiring_telemarketer_fulltime/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-043",
+    "to": "channel:r-remotejobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wyklny/hiring_business_development_representative/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-form-google-form",
+    "to": "finding:opp-rd-043",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wyklny/hiring_business_development_representative/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-043",
+    "to": "contact_point:rd-043-form",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wyklny/hiring_business_development_representative/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-044",
+    "to": "channel:r-remotejobs",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzx25l/jr_social_media_manager_remote_us_16832404hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-form-google-form",
+    "to": "finding:opp-rd-044",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzx25l/jr_social_media_manager_remote_us_16832404hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-044",
+    "to": "contact_point:rd-044-form",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/RemoteJobs/comments/1wzx25l/jr_social_media_manager_remote_us_16832404hr/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-045",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x1zov7/task_cold_call_a_batch_of_businesses_in_california/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-aesthetic-af",
+    "to": "finding:opp-rd-045",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x1zov7/task_cold_call_a_batch_of_businesses_in_california/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-045",
+    "to": "contact_point:rd-045-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x1zov7/task_cold_call_a_batch_of_businesses_in_california/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-046",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0yhbo/task_freelancers_needed_for_easy_long_term_tasks/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-tradertoday",
+    "to": "finding:opp-rd-046",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0yhbo/task_freelancers_needed_for_easy_long_term_tasks/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-046",
+    "to": "contact_point:rd-046-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0yhbo/task_freelancers_needed_for_easy_long_term_tasks/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-047",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0m0k3/task_marketing_work_nsfw_content/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-malubu",
+    "to": "finding:opp-rd-047",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0m0k3/task_marketing_work_nsfw_content/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-047",
+    "to": "contact_point:rd-047-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0m0k3/task_marketing_work_nsfw_content/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-048",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0e4ci/task_paid_need_french_video_transliteration_into/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-smalledge6846",
+    "to": "finding:opp-rd-048",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0e4ci/task_paid_need_french_video_transliteration_into/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-048",
+    "to": "contact_point:rd-048-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0e4ci/task_paid_need_french_video_transliteration_into/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-049",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0cukx/task_looking_for_someone_to_extract_phone_numbers/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-no-silver5990",
+    "to": "finding:opp-rd-049",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0cukx/task_looking_for_someone_to_extract_phone_numbers/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-049",
+    "to": "contact_point:rd-049-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x0cukx/task_looking_for_someone_to_extract_phone_numbers/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-050",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x06ao9/task_flexible_microgig_community_engagement/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-sad-ad7141",
+    "to": "finding:opp-rd-050",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x06ao9/task_flexible_microgig_community_engagement/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-050",
+    "to": "contact_point:rd-050-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1x06ao9/task_flexible_microgig_community_engagement/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-051",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wz2f1s/task_music_writers_needed_5piece/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-dtiforadults",
+    "to": "finding:opp-rd-051",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wz2f1s/task_music_writers_needed_5piece/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-051",
+    "to": "contact_point:rd-051-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wz2f1s/task_music_writers_needed_5piece/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-052",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wyv746/task_hiring_an_instagram_reel_editor/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-tara-kaun-hai",
+    "to": "finding:opp-rd-052",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wyv746/task_hiring_an_instagram_reel_editor/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-052",
+    "to": "contact_point:rd-052-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wyv746/task_hiring_an_instagram_reel_editor/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-053",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wymk3p/task_photoshop_3_corrected_characters_into/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-gonya12",
+    "to": "finding:opp-rd-053",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wymk3p/task_photoshop_3_corrected_characters_into/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-053",
+    "to": "contact_point:rd-053-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wymk3p/task_photoshop_3_corrected_characters_into/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-054",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wycw1i/task_make_phone_calls_50call/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-heidi-pb",
+    "to": "finding:opp-rd-054",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wycw1i/task_make_phone_calls_50call/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-054",
+    "to": "contact_point:rd-054-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wycw1i/task_make_phone_calls_50call/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-055",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wwvy5p/task_virtual_assistant_instagram_content_curator/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-devilwoodlighthouse",
+    "to": "finding:opp-rd-055",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wwvy5p/task_virtual_assistant_instagram_content_curator/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-055",
+    "to": "contact_point:rd-055-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wwvy5p/task_virtual_assistant_instagram_content_curator/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-056",
+    "to": "channel:r-slavelabour",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wwuwxe/task_need_someone_to_create_youtube_video/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-lasting-greatness",
+    "to": "finding:opp-rd-056",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wwuwxe/task_need_someone_to_create_youtube_video/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-056",
+    "to": "contact_point:rd-056-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/slavelabour/comments/1wwuwxe/task_need_someone_to_create_youtube_video/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-057",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x1a6ch/hiring_online_looking_for_content_creators/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-lifebutton",
+    "to": "finding:opp-rd-057",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x1a6ch/hiring_online_looking_for_content_creators/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-057",
+    "to": "contact_point:rd-057-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x1a6ch/hiring_online_looking_for_content_creators/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-058",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x0dpfj/hiring_ai_video_creator_editor_minimax_h3_mature/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-darshan-only",
+    "to": "finding:opp-rd-058",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x0dpfj/hiring_ai_video_creator_editor_minimax_h3_mature/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-058",
+    "to": "contact_point:rd-058-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x0dpfj/hiring_ai_video_creator_editor_minimax_h3_mature/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-059",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x06kt0/hiring_flexible_side_gig_community_engagement_10/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-sad-ad7141",
+    "to": "finding:opp-rd-059",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x06kt0/hiring_flexible_side_gig_community_engagement_10/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-059",
+    "to": "contact_point:rd-059-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1x06kt0/hiring_flexible_side_gig_community_engagement_10/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-060",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzpyve/hiring_beginner_sales_interns_remote_no/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-discord-harley-quinn1367",
+    "to": "finding:opp-rd-060",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzpyve/hiring_beginner_sales_interns_remote_no/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-060",
+    "to": "contact_point:rd-060-discord",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzpyve/hiring_beginner_sales_interns_remote_no/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-061",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzowhc/hiring_cold_caller_for_australian_local_businesses/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-jolly-letterhead-721",
+    "to": "finding:opp-rd-061",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzowhc/hiring_cold_caller_for_australian_local_businesses/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-061",
+    "to": "contact_point:rd-061-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzowhc/hiring_cold_caller_for_australian_local_businesses/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-062",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzkvzs/hiring_paid_ads_client_manager_financial_advisor/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-skyshaard",
+    "to": "finding:opp-rd-062",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzkvzs/hiring_paid_ads_client_manager_financial_advisor/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-062",
+    "to": "contact_point:rd-062-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzkvzs/hiring_paid_ads_client_manager_financial_advisor/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-063",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzag88/hiring_senior_full_stack_developer_for/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-ilillliilliii",
+    "to": "finding:opp-rd-063",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzag88/hiring_senior_full_stack_developer_for/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-063",
+    "to": "contact_point:rd-063-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wzag88/hiring_senior_full_stack_developer_for/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-064",
+    "to": "channel:r-forhire",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wz9g57/hiring_ai_video_creator_animator_for_58minute/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "person:poster-reddit-venoms97",
+    "to": "finding:opp-rd-064",
+    "rel": "offers",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wz9g57/hiring_ai_video_creator_animator_for_58minute/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-rd-064",
+    "to": "contact_point:rd-064-reddit",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://www.reddit.com/r/forhire/comments/1wz9g57/hiring_ai_video_creator_animator_for_58minute/",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-agg-001",
+    "to": "channel:remoteworkoffer",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://remoteworkoffer.com/job/vsJZ2M",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-agg-001",
+    "to": "contact_point:agg-001-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://remoteworkoffer.com/job/vsJZ2M",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-agg-002",
+    "to": "channel:remoteworkoffer",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://remoteworkoffer.com/job/ojok5v",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-agg-002",
+    "to": "contact_point:agg-002-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://remoteworkoffer.com/job/ojok5v",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-agg-003",
+    "to": "channel:remoteworkoffer",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://remoteworkoffer.com/job/uZsCjU",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-agg-003",
+    "to": "contact_point:agg-003-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://remoteworkoffer.com/job/uZsCjU",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-agg-004",
+    "to": "channel:remoteworkoffer",
+    "rel": "listed_in",
+    "attrs": {
+     "source": "https://remoteworkoffer.com/job/eGQCYj",
+     "confidence": "confirmed"
+    }
+   },
+   {
+    "from": "finding:opp-agg-004",
+    "to": "contact_point:agg-004-unknown",
+    "rel": "reached_via",
+    "attrs": {
+     "source": "https://remoteworkoffer.com/job/eGQCYj",
+     "confidence": "confirmed"
+    }
+   }
+  ]
+ }
+}
